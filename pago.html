@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pago PSE - FishingStore</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-logo">FS</span>
+      FishingStore
+    </a>
+  </div>
+</header>
+
+<main class="cart-page">
+
+  <section class="cart-hero">
+    <p class="section-label">Pago</p>
+    <h1>Pago Seguro PSE</h1>
+    <p>Seleccione su entidad bancaria para continuar.</p>
+  </section>
+
+  <div class="cart-box">
+
+    <label>Banco</label>
+    <select id="bank">
+      <option>Bancolombia</option>
+      <option>Davivienda</option>
+      <option>Banco de Bogotá</option>
+      <option>BBVA</option>
+      <option>Banco Popular</option>
+    </select>
+
+    <br><br>
+
+    <label>Tipo de Persona</label>
+    <select id="persona">
+      <option>Persona Natural</option>
+      <option>Persona Jurídica</option>
+    </select>
+
+    <br><br>
+
+    <button id="pay-btn" class="hero-button">
+      Pagar con PSE
+    </button>
+
+    <p id="resultado"></p>
+
+  </div>
+
+</main>
+
+<script>
+document.getElementById("pay-btn").addEventListener("click", () => {
+
+  document.getElementById("resultado").innerHTML =
+  "✅ Pago realizado exitosamente mediante PSE (Simulación académica).";
+
+  localStorage.removeItem("fishingstore-cart");
+
+});
+</script>
+
+</body>
+</html>
